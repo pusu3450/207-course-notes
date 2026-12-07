@@ -1,13 +1,13 @@
-/** A rectangle with a width and a height. */
+/** A rectangle with mutable dimensions. */
 public class Rectangle {
   private double width;
   private double height;
 
   /**
-   * Creates a rectangle with the given dimensions.
+   * Sets the initial dimensions.
    *
-   * @param width the initial width
-   * @param height the initial height
+   * @param width initial width
+   * @param height initial height
    */
   public Rectangle(double width, double height) {
     this.width = width;
@@ -15,18 +15,18 @@ public class Rectangle {
   }
 
   /**
-   * Computes the area using the current dimensions.
+   * Computes the area.
    *
-   * @return the product of the width and height
+   * @return width times height
    */
   public double area() {
     return width * height;
   }
 
   /**
-   * Multiplies both dimensions by the given factor.
+   * Scales both dimensions.
    *
-   * @param factor the multiplier for each dimension
+   * @param factor scale factor
    */
   public void scale(double factor) {
     width *= factor;
@@ -34,10 +34,10 @@ public class Rectangle {
   }
 
   /**
-   * Compares the areas of this rectangle and another.
+   * Compares areas.
    *
-   * @param other the rectangle to compare with
-   * @return true if this rectangle has a strictly greater area
+   * @param other second rectangle
+   * @return true if this rectangle has greater area
    */
   public boolean isLargerThan(Rectangle other) {
     return area() > other.area();

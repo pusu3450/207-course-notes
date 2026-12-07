@@ -59,7 +59,7 @@ Librarian ..> Catalogue
 Librarian ..> Member
 
 note right of LendingItem
-  Loan period: book = 21 days; DVD = 7 days.
-  Only items with a current loan accept holds.
+  Books: 21 days. DVDs: 7 days.
+  Holds only while on loan.
 end note
 @enduml
