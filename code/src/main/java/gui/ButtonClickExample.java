@@ -11,13 +11,13 @@ import javax.swing.JPanel;
 import javax.swing.JTextField;
 import javax.swing.SwingUtilities;
 
-/** A small Swing example: labelled text fields and a Submit button that shows a greeting dialog. */
+/** A Swing greeting form. */
 public class ButtonClickExample {
 
   /**
-   * Builds and displays the window.
+   * Opens the form.
    *
-   * @param args command-line arguments (unused)
+   * @param args unused
    */
   public static void main(String[] args) {
     SwingUtilities.invokeLater(
@@ -35,7 +35,13 @@ public class ButtonClickExample {
           JPanel buttonPanel = new JPanel();
           JButton submit = new JButton("Submit");
           buttonPanel.add(submit);
-          buttonPanel.add(new JButton("Cancel"));
+          JButton cancel = new JButton("Cancel");
+          buttonPanel.add(cancel);
+          cancel.addActionListener(
+              event -> {
+                firstNameField.setText("");
+                lastNameField.setText("");
+              });
 
           submit.addActionListener(
               new ActionListener() {
